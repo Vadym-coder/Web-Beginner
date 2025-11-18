@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  overflow: auto;
+}
+#logo {
+  display: flex;
+  justify-self: flex-start;
+  margin-left: 25px;
+  margin-top: 8px;
+  color: black;
+  font-family: sans-serif;
+}
+a {
+  text-decoration: none;
+}
+header{
+  display: grid;
+  grid-template-columns:repeat(3, 1fr) 350px;
+}
+.top {
+  display: flex;
+  justify-content: space-around;
+  grid-column: 4 / 5;
+}
+.top a {
+  color: black;
+  font-family: sans-serif;
+  text-decoration: none;
+  margin-top: 20px;
+}
+.text {
+  width: 50%;
+  margin: 0 auto;
+}
+.img {
+  height: 350px;
+  border-radius: 20%;
+  margin-top: 40px;
+  margin-bottom: 200px;
+}
+.img-space {
+  display: flex;
+  justify-content: space-evenly;
+}
+.card-space {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 90px;
+}
+.card-title {
+  text-align: center;
+}
+.cardtitle1 {
+  text-shadow: 5px 5px 5px royalblue;
+}
+.cardtitle2 {
+  text-shadow: 5px 5px 5px green;
+}
+.main_projects .card-body {
+  overflow: hidden;
+}
+footer {
+  margin-top: 100px;
+  background: black;
+  height: 350px;
+  color: white;
+}
+footer h4 {
+  margin-left: 20px;
+}
+#ft_text {
+  margin-top: 100px;
+}
+.text_ft {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.main_projects {
+  display: grid;
+  justify-content: center !important;
+  align-self: center !important;
+  margin: 40px 13%;
+  align-content: center;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 280px 280px;
+  grid-gap: 40px;
+}
+#image3 {
+  width: 300px;
+  height: 330px;
+  margin: 0 auto;
+  border-radius: 20%;
+}
+.pr_cards {
+  margin: 0 auto;
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 600px 600px;
+  grid-gap: 130px;
+}
+.pr_cards img {
+  height: 460px;
+}
+.card-space .card {
+  width:25%;
+}
+@media all and (max-width: 1200px) {
+  .card-space {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 600px 600px;
+  }
+}
+@media all and (max-width: 800px) {
+  .card-space {
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 600px 600px 600px;
+  }
+}
+@media all and (max-width: 500px) {
+  .card-space {
+  grid-template-columns: 1fr;
+  grid-template-rows: 600px 600px 600px 600px;
+  }
+}
+@media all and (max-width: 800px) {
+  .main_projects {
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(4, 275px);
+  margin: 0 auto;
+  }
+}
+@media all and (max-width: 1400px) {
+  .pr_cards {
+  grid-template-columns: 450px 450px;
+  grid-template-rows: 600px 600px;
+  }
+}
+@media all and (max-width: 750px) {
+  .pr_cards {
+  grid-template-columns: 1fr;
+  grid-template-rows: 600px 600px;
+  }
+}
